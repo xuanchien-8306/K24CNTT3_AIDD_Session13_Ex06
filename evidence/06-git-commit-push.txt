@@ -1,0 +1,52 @@
+﻿=== GIT LOG ===
+commit 451beab9e57acbecd57c9a51d3ccb23e6619e6a0
+Author: xuanchien-8306 <xuanchien319@gmail.com>
+Date:   Wed Dec 30 14:35:46 2026 +0700
+
+    Refactor request body reading logic
+
+ .gitignore                        |    3 +
+ AGENTS.md                         |   14 +
+ after.txt                         |   30 +
+ ai-log.md                         |   13 +
+ answers.md                        |   76 ++
+ before.txt                        |   30 +
+ evidence/01-before-tests.txt      |  Bin 0 -> 12620 bytes
+ evidence/02-capture-before.txt    |  Bin 0 -> 76 bytes
+ evidence/03-after-tests.txt       |  Bin 0 -> 12608 bytes
+ evidence/04-capture-after.txt     |  Bin 0 -> 74 bytes
+ evidence/05-diff-before-after.txt |  Bin 0 -> 944 bytes
+ index.html                        |   12 +
+ package-lock.json                 | 1792 +++++++++++++++++++++++++++++++++++++
+ package.json                      |   23 +
+ scripts/capture-responses.js      |   34 +
+ server/db.js                      |   31 +
+ server/index.js                   |  301 +++++++
+ src/App.jsx                       |   51 ++
+ src/BookingForm.jsx               |  243 +++++
+ src/DateField.jsx                 |   31 +
+ src/MyBookingsView.jsx            |  160 ++++
+ src/RoomsView.jsx                 |   88 ++
+ src/date.js                       |   50 ++
+ src/main.jsx                      |    5 +
+ src/styles.css                    |  428 +++++++++
+ tests/booking.api.test.js         |  625 +++++++++++++
+ tests/date.test.js                |   60 ++
+ tests/safety.api.test.js          |   59 ++
+ tests/server-helper.js            |   56 ++
+ vite.config.js                    |    4 +
+ 30 files changed, 4219 insertions(+)
+
+=== GIT REMOTE ===
+github	https://github.com/xuanchien-8306/K24CNTT3_AIDD_Session13_Ex06.git (fetch)
+github	https://github.com/xuanchien-8306/K24CNTT3_AIDD_Session13_Ex06.git (push)
+
+=== GIT STATUS ===
+On branch main
+Your branch is up to date with 'github/main'.
+
+nothing to commit, working tree clean
+
+=== GITHUB REPO VERIFICATION ===
+name:	xuanchien-8306/K24CNTT3_AIDD_Session13_Ex06
+description:	
